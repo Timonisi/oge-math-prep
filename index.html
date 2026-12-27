@@ -50,6 +50,12 @@
         <div class="hero-illustration" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="shape shape-triangle"></div><div class="shape shape-circle"></div><div class="shape shape-square"></div><span class="math-symbol plus">+</span><span class="math-symbol equal">=</span><span class="math-symbol pi">π</span></div>
       </section>
 
+      <section class="section-wrap task-practice panel" id="taskPractice">
+        <div class="panel-heading"><div><span class="pill task-pill">ПРАКТИКА</span><h3>Решай задания ОГЭ</h3><p class="muted">Выбирай тему, вводи ответ и сразу проверяй себя</p></div><div class="task-counter" id="taskCounter">Задание 1 из 8</div></div>
+        <div class="task-tabs" role="tablist" aria-label="Темы заданий"><button class="task-tab active" data-filter="all">Все</button><button class="task-tab" data-filter="numbers">Числа</button><button class="task-tab" data-filter="algebra">Алгебра</button><button class="task-tab" data-filter="geometry">Геометрия</button><button class="task-tab" data-filter="text">Задачи</button></div>
+        <div class="task-card" id="taskCard"><div class="task-meta"><span class="task-type" id="taskType">Числа и вычисления</span><span class="task-difficulty" id="taskDifficulty">Базовый уровень</span></div><p class="task-question" id="taskQuestion"></p><div class="task-answer"><label for="taskAnswer">Твой ответ</label><div class="answer-row"><input id="taskAnswer" inputmode="decimal" placeholder="Введите число" autocomplete="off"><button class="primary-button" id="checkAnswer">Проверить <span>→</span></button></div></div><div class="task-feedback" id="taskFeedback" aria-live="polite"></div><button class="next-task" id="nextTask">Следующее задание <span>→</span></button></div>
+      </section>
+
       <section class="section-wrap stats-grid" aria-label="Статистика">
         <article class="stat-card"><div class="stat-icon coral">∑</div><div><span class="stat-label">Решено задач</span><strong>248</strong><span class="stat-caption">+18 за эту неделю</span></div></article>
         <article class="stat-card"><div class="stat-icon yellow">√</div><div><span class="stat-label">Средний балл</span><strong>4,2 <small>/ 5</small></strong><span class="stat-caption">+0,4 за эту неделю</span></div></article>
