@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Решай ОГЭ — математика</title>
+  <meta name="description" content="Удобная платформа для подготовки к ОГЭ по математике" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Решай ОГЭ">
+        <span class="brand-mark">√</span>
+        <span>решай<span>огэ</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="nav-item active" href="#dashboard"><span class="nav-icon">⌂</span>Главная</a>
+        <a class="nav-item" href="#practice"><span class="nav-icon">▣</span>Практика</a>
+        <a class="nav-item" href="#progress"><span class="nav-icon">↗</span>Прогресс</a>
+        <a class="nav-item" href="#achievements"><span class="nav-icon">✦</span>Достижения</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="nav-item" href="#help"><span class="nav-icon">?</span>Помощь</a>
+        <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span>Настройки</a>
+        <div class="sidebar-note"><span class="note-dot"></span><div><strong>До экзамена</strong><br><span>112 дней</span></div></div>
+      </div>
+    </aside>
+
+    <main class="content" id="dashboard">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">√</span>решай<span>огэ</span></div>
+        <div class="top-actions"><button class="icon-button" aria-label="Уведомления">♧<span class="notification-dot"></span></button><button class="avatar" aria-label="Профиль">А</button></div>
+      </header>
+
+      <section class="greeting section-wrap">
+        <div>
+          <p class="eyebrow">Суббота, 26 декабря</p>
+          <h1>Привет, Анна <span class="wave">✦</span></h1>
+          <p class="muted">Продолжим подготовку? Маленькие шаги каждый день — большой результат.</p>
+        </div>
+        <button class="streak"><span class="fire">✦</span><strong>12</strong><span>дней подряд</span></button>
+      </section>
+
+      <section class="hero-card section-wrap">
+        <div class="hero-copy"><span class="pill light">МАТЕМАТИКА • ЗАДАНИЕ ДНЯ</span><h2>Решаем ОГЭ по шагам</h2><p>Тренируй именно математические навыки: вычисления, алгебру и геометрию.</p><button class="primary-button" id="startPlan">Решать задание <span>→</span></button></div>
+        <div class="hero-illustration" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="shape shape-triangle"></div><div class="shape shape-circle"></div><div class="shape shape-square"></div><span class="math-symbol plus">+</span><span class="math-symbol equal">=</span><span class="math-symbol pi">π</span></div>
+      </section>
+
+      <section class="section-wrap stats-grid" aria-label="Статистика">
+        <article class="stat-card"><div class="stat-icon coral">∑</div><div><span class="stat-label">Решено задач</span><strong>248</strong><span class="stat-caption">+18 за эту неделю</span></div></article>
+        <article class="stat-card"><div class="stat-icon yellow">√</div><div><span class="stat-label">Средний балл</span><strong>4,2 <small>/ 5</small></strong><span class="stat-caption">+0,4 за эту неделю</span></div></article>
+        <article class="stat-card"><div class="stat-icon lilac">π</div><div><span class="stat-label">Точность решений</span><strong>86%</strong><span class="stat-caption">+6% за эту неделю</span></div></article>
+      </section>
+
+      <section class="section-wrap split-layout" id="practice">
+        <div class="topics-panel panel"><div class="panel-heading"><div><h3>Разделы математики</h3><p class="muted">Выбирай тему и решай задания ОГЭ</p></div><a href="#practice" class="text-link">Все темы <span>→</span></a></div><div class="topic-list">
+          <button class="topic-row" data-topic="Числа и вычисления"><span class="topic-number coral-bg">01</span><span class="topic-info"><strong>Числа и вычисления</strong><small>Дроби, степени, корни, проценты</small></span><span class="topic-progress"><span class="mini-bar"><i style="width:72%"></i></span><small>72%</small></span><span class="row-arrow">→</span></button>
+          <button class="topic-row" data-topic="Алгебра"><span class="topic-number blue-bg">02</span><span class="topic-info"><strong>Алгебра</strong><small>Уравнения, неравенства, функции</small></span><span class="topic-progress"><span class="mini-bar blue"><i style="width:48%"></i></span><small>48%</small></span><span class="row-arrow">→</span></button>
+          <button class="topic-row" data-topic="Геометрия"><span class="topic-number yellow-bg">03</span><span class="topic-info"><strong>Геометрия</strong><small>Треугольники, окружности, площади</small></span><span class="topic-progress"><span class="mini-bar yellow"><i style="width:31%"></i></span><small>31%</small></span><span class="row-arrow">→</span></button>
+          <button class="topic-row" data-topic="Текстовые задачи"><span class="topic-number green-bg">04</span><span class="topic-info"><strong>Текстовые задачи</strong><small>Движение, работа, проценты</small></span><span class="topic-progress"><span class="mini-bar green"><i style="width:18%"></i></span><small>18%</small></span><span class="row-arrow">→</span></button>
+        </div></div>
+        <div class="side-column"><div class="panel exam-card"><div class="panel-heading"><div><h3>Математический вариант</h3><p class="muted">Все задания экзамена в одном месте</p></div><span class="exam-badge">ОГЭ</span></div><div class="exam-meta"><span>25 заданий</span><span>⏱ 3 ч 55 мин</span></div><div class="exam-line"><span>Формат</span><strong>Тренировка</strong></div><button class="secondary-button" id="mockExam">Начать вариант <span>→</span></button></div><div class="quote-card"><span class="quote-mark">“</span><p>Успех — это сумма небольших усилий, повторяемых изо дня в день.</p><span class="quote-author">— Роберт Кольер</span></div></div>
+      </section>
+
+      <section class="section-wrap progress-section" id="progress"><div class="panel-heading"><div><h3>Прогресс в математике</h3><p class="muted">Количество решённых задач по дням</p></div><select id="periodSelect" aria-label="Период"><option>Эта неделя</option><option>Последние 30 дней</option></select></div><div class="chart"><div class="chart-y"><span>40</span><span>30</span><span>20</span><span>10</span><span>0</span></div><div class="chart-area"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="bars"><div class="bar-wrap"><b style="height:45%"></b><small>Пн</small></div><div class="bar-wrap"><b style="height:62%"></b><small>Вт</small></div><div class="bar-wrap"><b style="height:35%"></b><small>Ср</small></div><div class="bar-wrap"><b class="today" style="height:82%"></b><small>Чт</small></div><div class="bar-wrap"><b style="height:55%"></b><small>Пт</small></div><div class="bar-wrap"><b style="height:28%"></b><small>Сб</small></div><div class="bar-wrap"><b style="height:12%"></b><small>Вс</small></div></div></div></div></section>
+      <footer class="footer section-wrap"><span>© 2026 решайогэ</span><span>Готовимся уверенно</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
